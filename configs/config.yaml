@@ -1,0 +1,11 @@
+exp_name: "materialflow"
+T_steps: 28
+n_avg: 1
+src_guidance_scale: 3.0
+tar_guidance_scale: 6.0
+size: 1024
+patch_size: 256
+n_min: 12
+n_max: 18
+alpha: 1.0
+beta: 1.0
