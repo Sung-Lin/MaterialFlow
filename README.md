@@ -73,10 +73,4 @@ We also thank the authors of MaTe: Images Are All You Need for Material Transfer
 
 ## Citation
 
-```bibtex
-@inproceedings{materialflow2026,
-  title     = {MaterialFlow: Attribute-Disentangled Material Transfer via Trajectory-Aware Velocity Modulation},
-  booktitle = {European Conference on Computer Vision (ECCV)},
-  year      = {2026},
-}
-```
+Coming soon.
