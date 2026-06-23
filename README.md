@@ -50,14 +50,14 @@ Edit `configs/config.yaml` to adjust transfer parameters:
 
 | Parameter | Default | Description |
 |-----------|---------|-------------|
-| `alpha` | `0.5` | Color (low-frequency) transfer strength |
+| `alpha` | `1.0` | Color (low-frequency) transfer strength |
 | `beta` | `1.0` | Texture (full-material) transfer strength |
 | `T_steps` | `28` | Total flow-matching steps |
 | `n_min` | `12` | Steps reserved for final refinement |
 | `n_max` | `18` | Steps used for velocity modulation |
 
 **Tips:**
-- To emphasize **color transfer**, increase `alpha` (e.g., `0.75`).
+- To emphasize **color transfer**, increase `alpha` (e.g., `1.3`).
 - To emphasize **texture transfer**, increase `beta` (e.g., `1.3`).
 - Setting `alpha=0` isolates texture-only transfer; setting `beta=0` isolates color-only transfer.
 
